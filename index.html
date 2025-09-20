@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thynk Unlimited</title>
+
+    <!-- Bootsrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <!-- Navbar -->
+    
+    <nav class="navbar navbar-light bg-light">
+        <div class="container">
+          <a class="navbar-brand" href="#">
+            <img class="teleIcon" src="./images/telegram.svg" alt="" width="30" height="24" class="d-inline-block"> <strong>Thynk Unlimited</strong>
+          </a>
+
+         
+    
+          <div class="navbar-nav">
+            <ul class="nav justify-content-end">
+            <a class="nav-link active" aria-current="page" href="#home">HOME</a>
+            <a class="nav-link" href="#service">SERVICE</a>
+            <a class="nav-link" href="#pricing">PRICING</a>
+            <button type="button" class="button">Contact us</button>
+            </ul>
+          </div>
+          </div>
+        </div>
+
+        <span class="navbar-toggler-icon"></span>
+        
+      </nav>
+
+
+      <!-- Home Page -->
+
+      <section id="home">
+
+        <div class="homePg">
+        <div class="homeImage">
+        <img src="./images/home.jpg" class="img-fluid" alt="...">
+        </div>
+
+        <div id="cardThreePic">
+
+        <div class="brief">
+          <div class="card-body" style="width: 21rem;">
+            <h2 class="card-title">Let's Explore The World with Us</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+            <button type="button" class="bttn">Learn more</button>
+
+          </div>
+        </div>
+        
+        <div class="images">
+        <img src="./images/picOne.jpg" width="200px" height="230px" class="img-thumbnail" alt="...">
+        <img src="./images/picTwo.jpg" width="200px" height="230px" class="img-thumbnail" alt="...">
+        <img src="images/picThree.jpg" width="200px" height="230px" class="img-thumbnail" alt="...">
+        </div>
+        
+        </div>
+
+      </div>
+      </section>
+
+      <!-- SECTION PAGE -->
+
+      <section id="service">
+
+        <div class="servicepage">
+          <h2>The Best Destination</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+              <div class="threeCardImage">
+
+                <div class="card">
+                <img class="card-img-top" src="./images/left.png" alt="">
+                <div class="card-body"></div>
+                </div>
+
+                <div class="card">
+                <img class="card-img-top" src="./images/middle.png" alt="">
+                <div class="card-body"></div>
+                </div>
+
+                <div class="card">
+                 <img class="card-img-top" src="./images/right.png" alt="">
+                 <div class="card-body"></div>
+                </div>
+                
+              </div> 
+      
+        </div>
+
+      </section>
+
+
+      <!-- Pricing Page -->
+
+      <section id="pricing">
+        <div class="pricePage">
+          <h2>Pricing Plan</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+
+
+          <div class="threePrice">
+
+          <div class="priceBorder">
+            <div class="twtImg">
+              <img src="./images/telegram.svg" alt="">
+            </div>
+              <h4>Basic Plan</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+
+              <div class="pricetag">
+                <h4>$100</h4>
+                <button type="button">Booking</button>
+              </div>    
+          </div>
+
+          <div class="priceBorder2">
+            <div class="twtImg">
+              <img src="./images/telegram.svg" alt="">
+            </div>
+              <h4>Best Value</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+
+              <div class="pricetag2">
+                <h4>$150</h4>
+                <button type="button">Booking</button>
+              </div>    
+          </div>
+
+          <div class="priceBorder">
+            <div class="twtImg">
+              <img src="./images/telegram.svg" alt="">
+            </div>
+              <h4>Exclusive</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+
+              <div class="pricetag">
+                <h4>$250</h4>
+                <button type="button">Booking</button>
+              </div>    
+          </div>
+
+        </div>
+
+
+        </div>
+
+      </section>
+      
+      <footer> <p>Sneha Dhar &copy; 2025</p> </footer>
+
+      <script>
+        const navbtn = document.querySelector(".navbar-toggler-icon").addEventListener("click", showNav, false);
+        const nav = document.querySelector(".nav");
+      
+         function showNav() {
+          nav.classList.toggle("active");
+        }
+       </script>
+
+     <!-- GSAP Library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+<!-- Your Animation File -->
+<script src="animation.js"></script>
+
+</body>
+</html>

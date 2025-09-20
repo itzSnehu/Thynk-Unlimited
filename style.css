@@ -1,0 +1,457 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #f6f6f6;
+    width: 100%;
+    min-height: 100vh;
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar-toggler-icon{
+    display: none;
+}
+.teleIcon{
+    background-color: #63806f;
+    padding: 3px;
+    border-radius: 4px;
+}
+
+strong{
+    margin-left: 4px;
+}
+
+.navbar{
+    width: 100%;
+    position: fixed;
+    z-index: 1;
+}
+
+.nav {
+    gap: 60px;   
+}
+.nav-link {
+    letter-spacing: 7px;
+    font-weight: bold;
+}
+
+.button {
+    padding: 0 30px;
+    background-color: #63806f;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+}
+
+/* HomePgae */
+
+#home{
+    width: 100%;
+    min-height: 100vh;
+}
+
+.homeImage{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img-fluid{
+    margin-top: 63px;
+    width: 80%;
+    height: 270px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+#cardThreePic{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+}
+
+.brief h2{
+    font-weight: bold;
+}
+.brief p{
+    font-size: 11px;
+    line-height: 2.5;
+}
+.bttn{
+    background-color: #63806f;
+    font-weight: bold;
+    color: white;
+    padding: 6px 18px;
+    border: none;
+    border-radius: 12px;
+}
+
+
+.img-thumbnail{
+    padding: 10px;
+}
+.images{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Service Page */
+
+#service{
+    width: 100%;
+    min-height: 100vh;
+}
+
+.servicepage{
+    background-color: #63806f;
+    width: 100%;
+    height: 560px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.servicepage h2{
+    padding: 20px 10px 10px 10px;
+    font-weight: bold;
+}
+
+.servicepage p{
+    width: 680px;
+    text-align: center;
+}
+
+.threeCardImage{
+    margin-top: 30px;
+    display: flex;
+    gap: 30px; 
+}
+.threeCardImage img {
+    width: 220px;
+    height: 220px;
+    border: 10px solid white;
+ 
+}
+
+/* Pricing Page */
+
+#pricing{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.pricePage{
+    background-color: #526b5c;
+    width: 86%;
+    height: 560px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.pricePage h2 {
+    padding-top: 50px;
+    font-weight: bold;
+}
+
+.pricePage p{
+    width: 680px;
+    text-align: center;
+}
+
+.threePrice{
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.priceBorder{
+    display: flex;
+    flex-direction: column;
+    width: 260px;
+    border: 2px solid white;
+    padding: 10px 8px;
+    border-radius: 20px;
+}
+.twtImg{
+    background-color: #63806f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 3px;
+    border-radius: 6px;
+}
+.twtImg img {
+    width: 50px;
+}
+
+.priceBorder h4 {
+    margin-top: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+.priceBorder p {
+    text-align: center;
+    width: 234px;
+    font-size: 10px;
+    font-weight: bold;
+    line-height: 20px;
+    word-spacing: 2px;
+}
+.pricetag{
+    display: flex;
+    justify-content: space-between;
+}
+.pricetag button {
+    border: none;
+    background-color: #63806f;
+    color: white;
+    font-weight: bold;
+    font-size: 1.3rem;
+    padding: 0 20px;
+    border-radius: 4px;
+}
+
+/* middle price tag */
+.priceBorder2{
+    display: flex;
+    flex-direction: column;
+    width: 270px;
+    height: 300px;
+    background-color: white;
+    padding: 14px 10px;
+    border-radius: 20px;
+}
+
+.twtImg{
+    background-color: #63806f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 3px;
+    border-radius: 6px;
+}
+.twtImg img {
+    width: 50px;
+}
+
+.priceBorder2 h4 {
+    margin-top: 18px;
+    text-align: center;
+    color: black;
+    font-weight: bold;
+}
+.priceBorder2 p {
+    text-align: center;
+    width: 242px;
+    color: black;
+    font-size: 10px;
+    font-weight: bold;
+    line-height: 20px;
+    word-spacing: 2px;
+}
+.pricetag2{
+    display: flex;
+    justify-content: space-between;
+}
+.pricetag2 h4{
+    color: #526b5c;
+}
+.pricetag2 button {
+    border: none;
+    background-color: #63806f;
+    color: white;
+    font-weight: bold;
+    font-size: 1.3rem;
+    padding: 0 28px;
+    border-radius: 4px;
+}
+
+footer {
+    width: 100%;
+    text-align: center;
+    background-color: #bbc7c0;
+    color: #526b5c;
+}
+
+footer p{
+    padding: 5px;
+    margin-bottom: 0;
+}
+/* Responsiveness */
+
+@media screen and (max-width: 1075px) {
+
+    #cardThreePic{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0px;
+    }
+
+    .images{
+        gap: 10px;
+    }
+}
+
+@media screen and (max-width: 993px) {
+
+    .container{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .homePg{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 80px;
+    }
+    .img-fluid{
+        margin-top: 100px;
+    }
+    #cardThreePic{
+        flex-direction: column;
+        gap: 50px;
+        padding-bottom: 30px;
+    }
+    .brief{
+        text-align: center;
+    }
+    .servicepage{
+        height: 100vh;
+    }
+
+    .priceBorder{
+        width: 200px;
+    }
+    .priceBorder2{
+        width: 240px;
+    }
+    .priceBorder p {
+        width: 180px;
+        font-size: 8px;
+    }
+    .priceBorder2 p {
+        font-size: 9px;
+        width: 220px;
+    }
+    .pricetag h4 {
+        font-size: 20px;
+    }
+    .pricetag button {
+        padding: 0px 16px;
+        font-size: 18px;
+    }
+    .pricetag2 button {
+        padding: 0px 20px;
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 803px) {
+    .navbar-toggler-icon{
+        display: block;
+        width: 30px;
+        top: 15px;
+        right: 10px;
+        position: fixed;
+        transition: 0.1s ease;
+    }
+    .nav{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        display: none;
+        transition: 2s;
+    }
+
+    .nav.active {
+        display: block;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .navbar-toggler-icon:hover{
+        border: 2px solid green;
+        border-radius: 2px;
+    }
+
+    #pricing{
+        width: 100%;
+        min-height: 100dvh;
+    }
+    .pricePage{
+        height: 100%;
+        padding: 40px 10px;
+    }
+    .pricePage p{
+        width: 100%;
+    }
+    .threePrice{
+        flex-direction: column;
+        gap: 40px;
+    }
+    .priceBorder{
+        width: 280px;
+        height: auto;
+    }
+    .priceBorder2{
+        width: 300px;
+        height: auto;
+   
+    }
+}
+
+@media screen and (max-width: 740px) {
+    .threeCardImage{
+        flex-direction: column;
+    }
+    .servicepage{
+        height: 100%;
+        padding: 60px 20px;
+    }
+    .servicepage p {
+        width: 80%;
+    }
+}
+
+@media screen and (max-width: 630px) {
+    .homePg{
+        height: 100%;
+    }
+
+    .cardThreePic{
+        padding: o 30px;
+    }
+
+    .brief{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+    .images{
+        flex-direction: column;
+    }
+}
